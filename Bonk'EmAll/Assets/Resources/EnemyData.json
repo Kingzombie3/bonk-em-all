@@ -1,0 +1,28 @@
+{
+"enemies": [
+    {
+        "enemyName": "Cactus",
+        "description": "do not hug him",
+        "health": 10,
+        "speed": 15,
+        "damage": 10,
+        "spriteName": "sprite_cactus"
+    },
+    {
+        "enemyName": "Snake",
+        "description": "pssst",
+        "health": 4,
+        "speed": 45,
+        "damage": 5,
+        "spriteName": "sprite_snake"
+    },
+    {
+        "enemyName": "Cactus Great",
+        "description": "really big cactus",
+        "health": 100,
+        "speed": 10,
+        "damage": 40,
+        "spriteName": "sprite_cactus"
+    }
+]
+}

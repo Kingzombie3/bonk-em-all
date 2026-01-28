@@ -1,0 +1,14 @@
+{
+  "characters": [
+    {
+      "name": "Wizard",
+      "description": "just a cute koldun",  
+      "maxHealth": 100,
+      "speed": 10,
+      "damage_mp": 1,
+      "regen": 10,
+      "spriteName": "sprite_wizard",
+      "startWeapon": "bullet"
+    }
+  ]
+}
