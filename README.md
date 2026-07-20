@@ -2,7 +2,7 @@
 VS-like game for test-task. Made in 5 days
 
 **Приветствую!**
-Чтобы запустить игру, загрузите архив и откройте Bonk'emAll.exe. (АРХИВ ЗДЕСЬ ВАМ НЕ ДАМ!)
+Чтобы запустить игру, загрузите её с [гугл диска](https://drive.google.com/file/d/1LI8CMWHFOTDkbiS2FEa9onNXadkXBFQA) и откройте BonkEmAll.exe.
 Приложение предназначено для ОС Windows x64.
 
 **Архитектура**
@@ -10,7 +10,7 @@ VS-like game for test-task. Made in 5 days
 Класс PlayerController реализует перемещение и автоматическую атаку игрока.
 Класс GameController отвечает за инициализацию и спавн врагов
 
-Характеристики персонажа игрока и враги загружаются из PlayerData.json и EnemyData.json соотвественно
+Характеристики персонажа игрока и врагов загружаются из PlayerData.json и EnemyData.json соотвественно
 
 Для оружий реализованы отдельные классы Projectile, AuraWeapon и Fireball_aura
 
