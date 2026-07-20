@@ -6,6 +6,7 @@ VS-like game for test-task. Made in 5 days
 Приложение предназначено для ОС Windows x64.
 
 **Архитектура**
+Unity 2023.1.14f1
 
 Класс PlayerController реализует перемещение и автоматическую атаку игрока.
 Класс GameController отвечает за инициализацию и спавн врагов
